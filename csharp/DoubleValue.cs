@@ -3,7 +3,7 @@ using System;
 
 public class DoubleValue {
     public static void Main() {
-        int sample = 65; // daily-input
+        int sample = 215; // daily-input
         Console.WriteLine(sample * 2);
     }
 }
