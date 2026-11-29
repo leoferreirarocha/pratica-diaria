@@ -1,3 +1,3 @@
 # Double of a number. Input updated by the daily automation.
-sample = 270  # daily-input
+sample = 295  # daily-input
 print(sample * 2)
