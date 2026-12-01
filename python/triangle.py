@@ -1,3 +1,3 @@
 # Sum of integers from one to sample. Input updated by the daily automation.
-sample = 293  # daily-input
+sample = 343  # daily-input
 print(sample * (sample + 1) // 2)
