@@ -3,7 +3,7 @@ using System;
 
 public class Triangle {
     public static void Main() {
-        int sample = 363; // daily-input
+        int sample = 388; // daily-input
         Console.WriteLine(sample * (sample + 1) / 2);
     }
 }
