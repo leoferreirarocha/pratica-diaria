@@ -3,7 +3,7 @@ using System;
 
 public class Square {
     public static void Main() {
-        int sample = 361; // daily-input
+        int sample = 386; // daily-input
         Console.WriteLine(sample * sample);
     }
 }
