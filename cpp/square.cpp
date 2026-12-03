@@ -2,7 +2,7 @@
 #include <iostream>
 
 int main() {
-    int sample = 381; // daily-input
+    int sample = 406; // daily-input
     std::cout << (sample * sample) << '\n';
     return 0;
 }
