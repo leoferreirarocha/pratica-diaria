@@ -1,3 +1,3 @@
 # Square of a number. Input updated by the daily automation.
-sample = 416  # daily-input
+sample = 441  # daily-input
 print(sample * sample)
