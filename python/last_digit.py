@@ -1,3 +1,3 @@
 # Last digit of a nonnegative integer. Input updated by the daily automation.
-sample = 494  # daily-input
+sample = 519  # daily-input
 print(sample % 10)
