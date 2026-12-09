@@ -1,7 +1,7 @@
 // Double of a number. Input updated by the daily automation.
 public class DoubleValue {
     public static void main(String[] args) {
-        int sample = 530; // daily-input
+        int sample = 555; // daily-input
         System.out.println(sample * 2);
     }
 }
