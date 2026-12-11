@@ -1,7 +1,7 @@
 // Last digit of a nonnegative integer. Input updated by the daily automation.
 public class LastDigit {
     public static void main(String[] args) {
-        int sample = 579; // daily-input
+        int sample = 604; // daily-input
         System.out.println(sample % 10);
     }
 }
