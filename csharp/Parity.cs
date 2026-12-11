@@ -3,7 +3,7 @@ using System;
 
 public class Parity {
     public static void Main() {
-        int sample = 587; // daily-input
+        int sample = 612; // daily-input
         Console.WriteLine(sample % 2);
     }
 }
